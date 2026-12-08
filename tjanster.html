@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>MotoRide.com</title>
+	<link rel="icon" type="image/png" sizes="96x96" href="fi.png">
+   <style>
+	
+		.fa {
+		padding: 20px;
+		font-size: 30px;
+		width: 50px;
+		text-align: center;
+		text-decoration: none;
+		margin: 5px 2px;
+		}
+
+		.fa:hover {
+		opacity: 0.7;
+		}
+
+		.fa-facebook {
+		color: black;
+		}
+	
+		.fa-youtube {
+		color: black;
+		}
+
+		.fa-instagram {
+		color: black;
+		}
+
+
+        /* Återställ marginaler */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-image: url('Svart och orange i solnedgången.png');
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            height: 100px;          /* Exakt 100px hög */
+            background: #f55d05;
+			opacity: 0.8;
+            color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 2rem;
+            flex-shrink: 0;         /* Krymp inte */
+        }
+
+        header .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        header nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+
+        header nav ul li a {
+            color: #000;
+            text-decoration: none;
+            padding: 0.5rem 0;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        header nav ul li a:hover {
+            border-bottom-color: #3498db;
+        }
+
+        /* ===== MAIN ===== */
+        main {
+            flex: 1;              /* Fyller ut allt tillgängligt utrymme */
+            padding: 2rem;
+            background: #595958;
+			opacity: 0.85;
+            margin: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+		
+		main ul {
+		color: #f55d05;
+		}
+		
+
+        /* ===== FOOTER ===== */
+        footer {
+            height: 100px;           /* Exakt 50px hög */
+            background: #f55d05;
+			opacity: 0.8;
+            color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            flex-shrink: 0;         /* Krymp inte */
+        }
+
+        footer a {
+            color: #f55d05;
+            text-decoration: none;
+        }
+
+        /* ===== RESPONSIVT ===== */
+        @media (max-width: 768px) {
+            header {
+                height: auto;       /* Ta bort fast höjd på liten skärm */
+                flex-direction: column;
+                padding: 1rem;
+                gap: 0.75rem;
+            }
+
+            header nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 0.75rem 1.5rem;
+            }
+
+            main {
+                margin: 0.5rem;
+                padding: 1.5rem;
+				backgroundcolor: red;
+            }
+
+            footer {
+                height: auto;       /* Ta bort fast höjd */
+                padding: 0.75rem;
+                text-align: center;
+            }
+        }
+
+        /* Bara lite extra styling för innehållet */
+        main h1 {
+            color: #f55d05;
+            margin-bottom: 1rem;
+        }
+
+        main p {
+            line-height: 1.6;
+            color: #f55d05;
+            margin-bottom: 0.75rem;
+        }
+
+        .content-card {
+            background: #595958;
+			opacity; 0.35;
+            padding: 1.5rem;
+            border-radius: 6px;
+            border-left: 4px solid #f55d05;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <div class="logo"><img src="logo.png" width="100" height="106"></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Hem</a></li>
+				<li><a href="produkter.html">Produkter</a></li>
+                <li><a href="tjanster.html">Tjänster</a></li>
+				<li><a href="testkorning.html">Testkörning</a></li>
+				<li><a href="om.html">Om oss</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== MAIN ===== -->
+    <main>
+        <h1>Tjänster</h1>
+        <p>
+            Lämna gärna in din motorcykel på en av våra verkstäder. Vi ser till att:
+        </p>
+        <ul style="margin-left: 1.5rem; color: #f55d05; line-height: 2;">
+            <li><strong>Allt funkar</strong></li>
+            <li><strong>Allt är rent</strong></li>
+            <li><strong>Allt är justerat till din smak</strong></li>
+			<li><strong>Allt är säkert att köra</strong></li>
+
+        </ul>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        &copy; <!-- Add font awesome icons -->
+	<a href="#" class="fa fa-facebook"></a>
+	<a href="#" class="fa fa-youtube"></a>
+	<a href="#" class="fa fa-instagram"></a>
+	
+	
+    </footer>
+
+</body>
+</html>
